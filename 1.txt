@@ -1,0 +1,70 @@
+confirm-before-quit = false
+theme = "catppuccin-macchiato"
+
+[fonts]
+family = "Maple Mono"
+size = 14
+
+[fonts.regular]
+family = "Maple Mono"
+style = "Normal"
+weight = 800
+
+[fonts.bold]
+family = "Maple Mono"
+style = "Normal"
+weight = 800
+
+[fonts.italic]
+family = "Maple Mono"
+style = "Italic"
+weight = 800
+
+[fonts.bold-italic]
+family = "Maple Mono"
+style = "Italic"
+weight = 800
+
+[window]
+opacity = 0.9
+opacity-cells = true
+blur = true
+
+[bindings]
+keys = [
+    # CMD и PowerShell
+    { key = "c", with = "control | alt", action = "Run(cmd.exe)" },
+    { key = "p", with = "control | alt", action = "Run(powershell.exe)" },
+
+    # Окна
+    { key = "n", with = "control | shift", action = "CreateWindow" },
+
+    # Вкладки
+    { key = "t", with = "control", action = "CreateTab" },
+    { key = "w", with = "control", action = "CloseTab" },
+    { key = "tab", with = "control", action = "SelectNextTab" },
+    { key = "tab", with = "control | shift", action = "SelectPrevTab" },
+
+    # Разделения
+    { key = "right", with = "control", action = "SplitRight" },
+    { key = "left", with = "control", action = "SplitRight" },
+    { key = "up", with = "control", action = "SelectNextSplit" },
+    { key = "down", with = "control", action = "SelectPrevSplit" },
+    { key = "x", with = "control | shift", action = "CloseSplitOrTab" },
+
+    # Шрифт
+    { key = "+", with = "control", action = "IncreaseFontSize" },
+    { key = "-", with = "control", action = "DecreaseFontSize" },
+    { key = "0", with = "control", action = "ResetFontSize" },
+
+    # Буфер обмена
+    { key = "c", with = "control | shift", action = "Copy" },
+    { key = "v", with = "control | shift", action = "Paste" },
+
+    # Палитра команд
+    { key = "p", with = "control | shift", action = "OpenCommandPalette" },
+]
+
+[window.background-image]
+path = "C:\\Users\\hp\\Downloads\\background.png"
+opacity = 0.25
